@@ -13,7 +13,7 @@ body {
   overflow-x: hidden;
 }
 
-/* 🔥 BACKGROUND */
+/*  BACKGROUND */
 .bg {
   position: fixed;
   top: 0;
@@ -32,20 +32,26 @@ body {
   opacity: 1;
 }
 
-/* 🌤️ LIGHT OVERLAY */
+/*  OVERLAY */
 .overlay {
   position: fixed;
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(255,255,255,0.7);
+  background: rgba(255,255,255,0.6);
   z-index: -1;
 }
 
 /* CONTENT */
 .container {
   padding: 80px 20px;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 /* PROFILE */
@@ -56,12 +62,17 @@ img {
   object-position: 50% 20%;
   border-radius: 50%;
   border: 3px solid #16a34a;
+  transition: 0.3s;
+}
+
+img:hover {
+  transform: scale(1.05);
 }
 
 /* TEXT */
 h1 {
   margin: 10px 0;
-  font-size: 32px;
+  font-size: 34px;
 }
 
 .tagline {
@@ -81,21 +92,22 @@ p {
 .btn {
   display: inline-block;
   margin: 15px;
-  padding: 10px 20px;
-  background: #16a34a;
+  padding: 12px 25px;
+  background: linear-gradient(45deg, #16a34a, #22c55e);
   color: white;
-  border-radius: 8px;
+  border-radius: 30px;
   text-decoration: none;
   transition: 0.3s;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
 }
 
 .btn:hover {
-  transform: scale(1.05);
+  transform: translateY(-3px) scale(1.05);
 }
 
 /* SECTIONS */
 .section {
-  margin-top: 40px;
+  margin-top: 50px;
 }
 
 /* SKILLS */
@@ -125,12 +137,19 @@ p {
 .project:hover {
   transform: scale(1.05);
 }
+
+/* FOOTER */
+footer {
+  margin-top: 50px;
+  font-size: 14px;
+  color: #555;
+}
 </style>
 </head>
 
 <body>
 
-<!-- 🔥 BACKGROUND IMAGES -->
+<!--  BACKGROUND -->
 <div class="bg active" id="bg1" style="background-image: url('bg1.jpg');"></div>
 <div class="bg" id="bg2" style="background-image: url('bg2.jpg');"></div>
 <div class="bg" id="bg3" style="background-image: url('bg3.jpg');"></div>
@@ -143,25 +162,19 @@ p {
 
 <h1>Jiya Saju</h1>
 
-<!-- 🔥 TAGLINE -->
 <p class="tagline">
-Turning ideas into something real.
-</p>
-
-<!-- 🔥 UNIQUE INTRO -->
+Think. Build. Dominate.
 <p>
-Not just a Computer Science student, but someone in the process of becoming a creator.
+Not just a CS student — trying to become a creator, one project at a time.
 </p>
 
-<p>📍 Mar Baselios Christian College of Engineering & Technology</p>
+<p> Mar Baselios Christian College of Engineering & Technology</p>
 
-<!-- 🔗 BUTTONS -->
 <div>
 <a href="https://www.linkedin.com/in/jiya-saju-993349319" target="_blank" class="btn">🔗 LinkedIn</a>
 <a href="https://github.com/jiya-saju2005" target="_blank" class="btn">💻 GitHub</a>
 </div>
 
-<!-- 💻 SKILLS -->
 <div class="section">
 <h2>Skills</h2>
 
@@ -172,22 +185,24 @@ Not just a Computer Science student, but someone in the process of becoming a cr
 <div class="skill">UI/UX</div>
 <div class="skill">AI</div>
 <div class="skill">Problem Solving</div>
-
 </div>
 
-<!-- 🚀 PROJECTS -->
 <div class="section">
 <h2>Projects</h2>
 
 <div class="project">
- Study Plant Tracker – A unique habit-based system
+ Study Plant Tracker — a small habit-based system
 </div>
 
 <div class="project">
- Blood Donation Website – Connecting donors & recipients
+ Blood Donation Website — connecting donors & people in need
 </div>
 
 </div>
+
+<footer>
+built by jiya • 2026
+</footer>
 
 </div>
 
