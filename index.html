@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Jiya Saju | Portfolio</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  color: black;
+  overflow-x: hidden;
+}
+
+/* 🔥 BACKGROUND */
+.bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0;
+  transition: opacity 2s ease-in-out;
+}
+
+.bg.active {
+  opacity: 1;
+}
+
+/* 🌤️ LIGHT OVERLAY */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255,255,255,0.7);
+  z-index: -1;
+}
+
+/* CONTENT */
+.container {
+  padding: 80px 20px;
+}
+
+/* PROFILE */
+img {
+  width: 170px;
+  height: 170px;
+  object-fit: cover;
+  object-position: 50% 20%;
+  border-radius: 50%;
+  border: 3px solid #16a34a;
+}
+
+/* TEXT */
+h1 {
+  margin: 10px 0;
+  font-size: 32px;
+}
+
+.tagline {
+  color: #16a34a;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+p {
+  max-width: 650px;
+  margin: auto;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  margin: 15px;
+  padding: 10px 20px;
+  background: #16a34a;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* SECTIONS */
+.section {
+  margin-top: 40px;
+}
+
+/* SKILLS */
+.skill {
+  display: inline-block;
+  background: #f1f5f9;
+  padding: 8px 14px;
+  margin: 5px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.skill:hover {
+  transform: scale(1.1);
+}
+
+/* PROJECT */
+.project {
+  background: #f1f5f9;
+  margin: 15px auto;
+  padding: 15px;
+  border-radius: 10px;
+  max-width: 500px;
+  transition: 0.3s;
+}
+
+.project:hover {
+  transform: scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🔥 BACKGROUND IMAGES -->
+<div class="bg active" id="bg1" style="background-image: url('bg1.jpg');"></div>
+<div class="bg" id="bg2" style="background-image: url('bg2.jpg');"></div>
+<div class="bg" id="bg3" style="background-image: url('bg3.jpg');"></div>
+
+<div class="overlay"></div>
+
+<div class="container">
+
+<img src="photo.jpg">
+
+<h1>Jiya Saju</h1>
+
+<!-- 🔥 TAGLINE -->
+<p class="tagline">
+Turning ideas into something real.
+</p>
+
+<!-- 🔥 UNIQUE INTRO -->
+<p>
+Not just a Computer Science student, but someone in the process of becoming a creator.
+</p>
+
+<p>📍 Mar Baselios Christian College of Engineering & Technology</p>
+
+<!-- 🔗 BUTTONS -->
+<div>
+<a href="https://www.linkedin.com/in/jiya-saju-993349319" target="_blank" class="btn">🔗 LinkedIn</a>
+<a href="https://github.com/jiya-saju2005" target="_blank" class="btn">💻 GitHub</a>
+</div>
+
+<!-- 💻 SKILLS -->
+<div class="section">
+<h2>Skills</h2>
+
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Python</div>
+<div class="skill">UI/UX</div>
+<div class="skill">AI</div>
+<div class="skill">Problem Solving</div>
+
+</div>
+
+<!-- 🚀 PROJECTS -->
+<div class="section">
+<h2>Projects</h2>
+
+<div class="project">
+ Study Plant Tracker – A unique habit-based system
+</div>
+
+<div class="project">
+ Blood Donation Website – Connecting donors & recipients
+</div>
+
+</div>
+
+</div>
+
+<script>
+let current = 1;
+
+setInterval(() => {
+  document.getElementById("bg" + current).classList.remove("active");
+  current = current % 3 + 1;
+  document.getElementById("bg" + current).classList.add("active");
+}, 5000);
+</script>
+
+</body>
+</html>
